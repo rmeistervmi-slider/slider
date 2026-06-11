@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://unpkg.com/img-comparison-slider@7/dist/styles.css">
+<script defer src="https://unpkg.com/img-comparison-slider@7/dist/index.js"></script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.wrapper {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+img-comparison-slider {
+  width: 100%;
+}
+
+.caption {
+  font-size: 12px;
+  opacity: 0.6;
+  text-align: center;
+  margin-top: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+  <img-comparison-slider>
+    <img slot="first" src="https://vermittlung-muenster-immobilien.de/wp-content/uploads/sites/10/2026/04/35243-720777-9481235f-e67d-4f5d-8e71-f883adbc6461-foto.jpg">
+    <img slot="second" src="https://vermittlung-muenster-immobilien.de/wp-content/uploads/sites/10/2026/04/35243-720821-6abd5fff-783d-4aef-89e7-47ac3d51f521-foto.jpg">
+  </img-comparison-slider>
+
+  <div class="caption">
+    Visualisierung – Möblierung dient nur als Einrichtungsvorschlag.
+  </div>
+</div>
+
+</body>
+</html>
